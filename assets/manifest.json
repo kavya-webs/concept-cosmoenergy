@@ -1,0 +1,186 @@
+[
+  {
+    "name": "hero-sky",
+    "file": "assets/images/hero-sky.webp",
+    "original": "assets/originals/Ss87WdLoqtNCvaghtqpXQxsznjk.png",
+    "source": "https://framerusercontent.com/images/Ss87WdLoqtNCvaghtqpXQxsznjk.png",
+    "width": 1376,
+    "height": 768
+  },
+  {
+    "name": "hero-house",
+    "file": "assets/images/hero-house.webp",
+    "original": "assets/originals/0fHDe2iBdq8jcNJtLJtaRz2EiXc.png",
+    "source": "https://framerusercontent.com/images/0fHDe2iBdq8jcNJtLJtaRz2EiXc.png",
+    "width": 1920,
+    "height": 691
+  },
+  {
+    "name": "about-installation",
+    "file": "assets/images/about-installation.webp",
+    "original": "assets/originals/yz7dpTXEV87kiBDV7C7XVI568Q.png",
+    "source": "https://framerusercontent.com/images/yz7dpTXEV87kiBDV7C7XVI568Q.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "name": "about-professional",
+    "file": "assets/images/about-professional.webp",
+    "original": "assets/originals/UAp3aOgZXmMPRG2Gr2r0ECoqzU.png",
+    "source": "https://framerusercontent.com/images/UAp3aOgZXmMPRG2Gr2r0ECoqzU.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "name": "about-ground",
+    "file": "assets/images/about-ground.webp",
+    "original": "assets/originals/a90oHrEkk6XgBVRkNO3QkvDGRY.png",
+    "source": "https://framerusercontent.com/images/a90oHrEkk6XgBVRkNO3QkvDGRY.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "name": "about-monitoring",
+    "file": "assets/images/about-monitoring.webp",
+    "original": "assets/originals/CMWpTocf0ACMliCG9uKO1okmlo.png",
+    "source": "https://framerusercontent.com/images/CMWpTocf0ACMliCG9uKO1okmlo.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "name": "service-home",
+    "file": "assets/images/service-home.webp",
+    "original": "assets/originals/KLec2lHNIL2FXAGxagNZs6yeAE.png",
+    "source": "https://framerusercontent.com/images/KLec2lHNIL2FXAGxagNZs6yeAE.png",
+    "width": 1200,
+    "height": 660
+  },
+  {
+    "name": "service-savings",
+    "file": "assets/images/service-savings.webp",
+    "original": "assets/originals/y20gbmvWCf91BsDb3MiOzpYwKQ.png",
+    "source": "https://framerusercontent.com/images/y20gbmvWCf91BsDb3MiOzpYwKQ.png",
+    "width": 1200,
+    "height": 723
+  },
+  {
+    "name": "service-monitoring",
+    "file": "assets/images/service-monitoring.webp",
+    "original": "assets/originals/zSsNc6A7TsxzWG0fw5Xha8eu3Q.png",
+    "source": "https://framerusercontent.com/images/zSsNc6A7TsxzWG0fw5Xha8eu3Q.png",
+    "width": 1200,
+    "height": 723
+  },
+  {
+    "name": "service-installation",
+    "file": "assets/images/service-installation.webp",
+    "original": "assets/originals/SpbvEPTkWhMgwMirh9WYaeeVbV8.png",
+    "source": "https://framerusercontent.com/images/SpbvEPTkWhMgwMirh9WYaeeVbV8.png",
+    "width": 1200,
+    "height": 724
+  },
+  {
+    "name": "service-sustainability",
+    "file": "assets/images/service-sustainability.webp",
+    "original": "assets/originals/PbMWA2lrkziF7IzfURSETqJLjys.png",
+    "source": "https://framerusercontent.com/images/PbMWA2lrkziF7IzfURSETqJLjys.png",
+    "width": 1200,
+    "height": 724
+  },
+  {
+    "name": "service-efficiency",
+    "file": "assets/images/service-efficiency.webp",
+    "original": "assets/originals/vaK43sIdOULucegekA4FrMItMmY.png",
+    "source": "https://framerusercontent.com/images/vaK43sIdOULucegekA4FrMItMmY.png",
+    "width": 1200,
+    "height": 805
+  },
+  {
+    "name": "benefits-rooftop",
+    "file": "assets/images/benefits-rooftop.webp",
+    "original": "assets/originals/rJ2H6Ncv80fdhQmNLuId0z3pU.png",
+    "source": "https://framerusercontent.com/images/rJ2H6Ncv80fdhQmNLuId0z3pU.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "name": "project-residential",
+    "file": "assets/images/project-residential.webp",
+    "original": "assets/originals/vNBcifoGCmAEmxetYuSO67NOcU.jpg",
+    "source": "https://framerusercontent.com/images/vNBcifoGCmAEmxetYuSO67NOcU.jpg",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "name": "project-commercial",
+    "file": "assets/images/project-commercial.webp",
+    "original": "assets/originals/P5SaOdJhtAFwAXieRt7XgB1hTA.jpg",
+    "source": "https://framerusercontent.com/images/P5SaOdJhtAFwAXieRt7XgB1hTA.jpg",
+    "width": 1200,
+    "height": 798
+  },
+  {
+    "name": "project-installation",
+    "file": "assets/images/project-installation.webp",
+    "original": "assets/originals/crtAPSC4ymJakXu1CagocBeUlUw.jpg",
+    "source": "https://framerusercontent.com/images/crtAPSC4ymJakXu1CagocBeUlUw.jpg",
+    "width": 1200,
+    "height": 820
+  },
+  {
+    "name": "project-inspection",
+    "file": "assets/images/project-inspection.webp",
+    "original": "assets/originals/u0s4V4MeDEaLubizTBg0qAdAWA.jpg",
+    "source": "https://framerusercontent.com/images/u0s4V4MeDEaLubizTBg0qAdAWA.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "name": "review-daniel",
+    "file": "assets/images/review-daniel.webp",
+    "original": "assets/originals/Bf5PpwlHezvzdhBMuCDaUnAlihI.png",
+    "source": "https://framerusercontent.com/images/Bf5PpwlHezvzdhBMuCDaUnAlihI.png",
+    "width": 960,
+    "height": 1200
+  },
+  {
+    "name": "review-michael",
+    "file": "assets/images/review-michael.webp",
+    "original": "assets/originals/GrZJDb54VZqnUqcXML7yBiIv4.png",
+    "source": "https://framerusercontent.com/images/GrZJDb54VZqnUqcXML7yBiIv4.png",
+    "width": 519,
+    "height": 593
+  },
+  {
+    "name": "review-emily",
+    "file": "assets/images/review-emily.webp",
+    "original": "assets/originals/wIsnQzOQO7F4dx0Q5K8hVfy0RA.png",
+    "source": "https://framerusercontent.com/images/wIsnQzOQO7F4dx0Q5K8hVfy0RA.png",
+    "width": 960,
+    "height": 1200
+  },
+  {
+    "name": "review-ethan",
+    "file": "assets/images/review-ethan.webp",
+    "original": "assets/originals/MRQlFC5gFbT5QCAHVeGJa9iLEhg.png",
+    "source": "https://framerusercontent.com/images/MRQlFC5gFbT5QCAHVeGJa9iLEhg.png",
+    "width": 896,
+    "height": 1200
+  },
+  {
+    "name": "review-james",
+    "file": "assets/images/review-james.webp",
+    "original": "assets/originals/Q6jgEIElJXIApeLOFCWs5SsD5w.png",
+    "source": "https://framerusercontent.com/images/Q6jgEIElJXIApeLOFCWs5SsD5w.png",
+    "width": 896,
+    "height": 1200
+  },
+  {
+    "name": "footer-solar",
+    "file": "assets/images/footer-solar.webp",
+    "original": "assets/originals/kewGraGdkuDeNjnXK1JadnTgI0E.png",
+    "source": "https://framerusercontent.com/images/kewGraGdkuDeNjnXK1JadnTgI0E.png",
+    "width": 1200,
+    "height": 519
+  }
+]

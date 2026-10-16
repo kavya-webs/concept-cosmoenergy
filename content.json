@@ -1,0 +1,63 @@
+{
+  "company": "Cosmo Solor",
+  "email": "contact@cosmoenergy.com",
+  "phone": "+97108065753",
+  "whatsapp": "97108065753",
+  "address": "A-34/35, Aspect Tower, Business Bay, Dubai",
+  "hours": "Business hours to be confirmed",
+  "heroTitle": "Solar energy that moves the world forward",
+  "heroDescription": "Powering homes and businesses with clean, renewable solar solutions. Reduce your carbon footprint and energy costs today.",
+  "aboutTitle": "Smart Solar Solutions for Homes and Businesses",
+  "aboutDescription": "We install solar systems for homeowners, factories, and businesses. From your first consultation to installation, Cosmo Solor helps you make the switch to clean energy.",
+  "stats": [[10,"+","Solar Industry Experience","Helping homes and businesses make the switch to solar with over a decade of experience."],[2500,"+","Solar Projects Completed","Solar installations designed around the energy needs of homes, factories, and commercial properties."],[3000,"+","Customers Served","Supporting customers on their journey toward cleaner, more independent energy."]],
+  "services": [
+    ["Home Solar Installation","Custom rooftop solar systems designed for your home and everyday energy needs.","service-home","sun"],
+    ["Cost Savings","Generate your own electricity and reduce your dependence on grid energy.","service-savings","money"],
+    ["Smart Monitoring","Understand your solar production and keep track of system performance.","service-monitoring","chart"],
+    ["Expert Installation","Solar panel installation for homes, factories, and commercial properties.","service-installation","tool"],
+    ["Sustainability","Clean renewable energy for a cleaner, greener, and more sustainable future.","service-sustainability","leaf"],
+    ["Energy Efficiency","Make the most of your available roof space and solar energy potential.","service-efficiency","bolt"]
+  ],
+  "reels": [
+    ["about-installation","4/10/2026","Residential Solar Installation","Installing efficient rooftop solar panels to power homes with clean renewable energy solutions daily."],
+    ["about-professional","10/2/2024","Professional Solar Setup","Technicians installing rooftop solar systems for efficient, reliable clean energy production."],
+    ["about-ground","2/26/2025","Ground Solar System","Ground mounted solar panels delivering renewable electricity for homes and small businesses daily."],
+    ["about-monitoring","8/28/2025","Solar Performance Monitoring","Monitoring solar system performance to maintain efficiency and consistent energy output."]
+  ],
+  "benefits": [
+    ["Lower Electricity Bills","Generate solar power and reduce monthly electricity costs.","money"],
+    ["Energy Independence","Produce your own renewable electricity and rely less on the grid.","shield"],
+    ["Increase Property Value","Add a useful energy upgrade to your home or commercial property.","chart"],
+    ["Eco Impact","Reduce your carbon footprint with clean energy from the sun.","leaf"],
+    ["Government Incentives","Ask our team about applicable local programs and eligibility for your property.","sun"],
+    ["Long-Term Energy Savings","Make a lasting investment in the energy your property uses every day.","bolt"]
+  ],
+  "projects": [
+    ["Residential Rooftop Solar","10kW rooftop solar system installed for a modern family home to reduce electricity bills and generate clean renewable energy.","project-residential"],
+    ["Commercial Solar Installation","40kW solar system installed on a commercial facility to power daily operations and significantly reduce energy costs.","project-commercial"],
+    ["Home Solar Panel Setup","High-efficiency rooftop solar panels installed with smart inverter technology for optimized energy production.","project-installation"],
+    ["Solar System Inspection","Routine inspection and maintenance to ensure maximum solar panel performance and long-term energy savings.","project-inspection"]
+  ],
+  "steps": [
+    ["Home Assessment",["Virtual or in-person site evaluation","Customized solar system design","Detailed energy savings analysis"]],
+    ["Personalized Quote",["System specifications and pricing","Flexible financing options explained","Permits and documentation handled"]],
+    ["Expert Installation",["Certified solar technicians","Quick and safe installation","Quality inspection included"]],
+    ["System Activation",["Utility connection and testing","Monitoring system setup","Start generating clean solar energy"]]
+  ],
+  "testimonials": [
+    ["Daniel Carter","Switching to solar with this team was seamless. Our electricity bills dropped significantly within the first month.","review-daniel"],
+    ["Michael Brooks","Professional installation and excellent support throughout the entire process. Highly recommend their solar solutions.","review-michael"],
+    ["Emily Parker","The solar system works perfectly and the monitoring tools help track our energy production daily.","review-emily"],
+    ["Ethan Walker","Great experience from consultation to installation. The team was knowledgeable and very efficient.","review-ethan"],
+    ["James Walker","Reliable solar installation with clear guidance and outstanding customer service from start to finish.","review-james"]
+  ],
+  "faqs": [
+    ["What solar services do you offer?","We provide solar solutions including consultation, system design, installation, and maintenance services."],
+    ["How much can I save with solar panels?","Solar panels can significantly reduce electricity bills depending on system size, energy usage, and sunlight availability."],
+    ["How long does solar installation take?","Most residential solar installations are completed within one to three days after system approval."],
+    ["Do solar panels work during cloudy weather?","Yes, solar panels still generate electricity during cloudy days, although production may be slightly reduced."],
+    ["How long do solar panels last?","Most solar panels have a lifespan of 25–30 years with minimal maintenance required."],
+    ["Do you offer system maintenance and support?","Yes, we provide monitoring, maintenance services, and technical support to ensure optimal system performance."]
+  ],
+  "formEndpoint": ""
+}

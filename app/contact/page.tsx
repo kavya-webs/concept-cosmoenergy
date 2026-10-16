@@ -1,0 +1,6 @@
+import data from '@/content.json';
+import {Words,Reveal} from '@/components/motion';
+import {Icon} from '@/components/ui';
+import {ContactForm} from '@/components/contact-form';
+export const metadata={title:'Get a Solar Consultation'};
+export default function Contact(){return <main id="main" className="contact-page"><section className="wrap contact-section"><div className="section-heading"><Reveal><p className="eyebrow">/ Contact us</p></Reveal><Words as="h1" text="Let’s Talk About Your Solar Needs"/><Reveal delay={.2}><p>Contact us for consultations, inquiries, or support — our team is here to guide you every step of the way.</p></Reveal></div><ContactForm/><div className="contact-cards">{[['Free Consultation','Speak with our team about solar solutions for your home or business.','sun',data.email,`mailto:${data.email}`],['Project Inquiries','Send details about your solar project and receive a personalized quote.','chart',data.email,`mailto:${data.email}`],['Schedule a Call','Discuss your property and energy needs with the Cosmo Solor team.','bolt',data.phone,`tel:${data.phone}`]].map(c=><article key={c[0]}><span className="icon-tile"><Icon name={c[2]}/></span><h3>{c[0]}</h3><p>{c[1]}</p><a href={c[4]}>{c[3]} ↗</a></article>)}</div></section></main>}

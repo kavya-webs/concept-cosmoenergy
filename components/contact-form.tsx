@@ -1,0 +1,13 @@
+'use client';
+import {useState} from 'react';
+import data from '@/content.json';
+export function ContactForm(){
+ const [message,setMessage]=useState(''),[draft,setDraft]=useState(''),[sending,setSending]=useState(false);
+ return <form id="consultation-form" onSubmit={async event=>{
+  event.preventDefault();const form=event.currentTarget;const fields=Object.fromEntries(new FormData(form));setDraft('');
+  if(data.formEndpoint){setSending(true);setMessage('Sending your inquiry…');try{const response=await fetch(data.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(fields)});if(!response.ok)throw new Error();setMessage('Thank you. Your inquiry has been sent to our team.');form.reset()}catch{setMessage('Your inquiry could not be sent. Please email or call us using the contact details below.')}finally{setSending(false)}return;}
+  const body=`Name: ${fields.name}\nPhone: ${fields.phone}\nEmail: ${fields.email}\nProperty: ${fields.property}\n\n${fields.message}`;
+  const link=`mailto:${data.email}?subject=${encodeURIComponent('Solar consultation — '+fields.property)}&body=${encodeURIComponent(body)}`;
+  setDraft(link);setMessage('Your inquiry is ready. Review and send it in your email app.');window.location.href=link;
+ }}><div className="form-row"><label htmlFor="name">Name<input id="name" name="name" autoComplete="name" placeholder="Name" required maxLength={100}/></label><label htmlFor="phone">Phone Number<input id="phone" name="phone" type="tel" autoComplete="tel" placeholder="Phone Number" required maxLength={30}/></label></div><div className="form-row"><label htmlFor="email">Email<input id="email" name="email" type="email" autoComplete="email" placeholder="Email" required maxLength={160}/></label><label htmlFor="property">Property Type<select id="property" name="property" required defaultValue=""><option value="">Select…</option><option>Residential Property</option><option>Commercial Building</option><option>Industrial Facility</option></select></label></div><label htmlFor="message">Message<textarea id="message" name="message" rows={5} placeholder="Tell us about your solar project" required maxLength={5000}/></label><button className="cta form-submit" type="submit" disabled={sending}>{sending?'Sending…':'Submit'}<span aria-hidden="true">➜</span></button><p className="form-note">{data.formEndpoint?'Send your inquiry to our team.':'This form prepares an email to our team. Your email app opens so you can review and send it.'}</p><p id="form-status" role="status" aria-live="polite">{message} {draft&&<a href={draft}>Open email draft</a>}</p></form>
+}
