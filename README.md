@@ -36,7 +36,7 @@ For direct delivery, set `formEndpoint` in `content.json` to an HTTPS endpoint t
 ## Content still awaiting replacement
 
 - The company spelling is **Cosmo Solor**, exactly as supplied.
-- Phone and WhatsApp use **+97108065753**, exactly as supplied; confirm the number before launch.
+- Phone and WhatsApp use the placeholder **+971500000142**; replace with a verified number before launch.
 - Project examples, reel descriptions, and testimonials are reference placeholders. The site labels these as samples.
 - FAQs and the process follow the supplied/reference wording; confirm maintenance, financing, certification, and installation-time claims before launch.
 - The logo is a temporary editable wordmark. Business hours and social accounts are not supplied; social symbols are non-linked placeholders.
